@@ -1,0 +1,131 @@
+{
+  "subset_size": 10000,
+  "sweep": [
+    {
+      "kernel": "linear",
+      "C": 0.01,
+      "train_acc": 0.6679,
+      "val_acc": 0.476,
+      "sv_fraction": 0.8313,
+      "time_s": 45.7
+    },
+    {
+      "kernel": "linear",
+      "C": 0.1,
+      "train_acc": 0.7659,
+      "val_acc": 0.4686,
+      "sv_fraction": 0.7944,
+      "time_s": 55.7
+    },
+    {
+      "kernel": "linear",
+      "C": 1,
+      "train_acc": 0.8695,
+      "val_acc": 0.462,
+      "sv_fraction": 0.7757,
+      "time_s": 125.3
+    },
+    {
+      "kernel": "linear",
+      "C": 10,
+      "train_acc": 0.9562,
+      "val_acc": 0.4496,
+      "sv_fraction": 0.7634,
+      "time_s": 513.0
+    },
+    {
+      "kernel": "linear",
+      "C": 100,
+      "train_acc": 0.9954,
+      "val_acc": 0.4394,
+      "sv_fraction": 0.758,
+      "time_s": 1312.2
+    },
+    {
+      "kernel": "poly",
+      "C": 0.01,
+      "train_acc": 0.124,
+      "val_acc": 0.108,
+      "sv_fraction": 0.9998,
+      "time_s": 66.0
+    },
+    {
+      "kernel": "poly",
+      "C": 0.1,
+      "train_acc": 0.2518,
+      "val_acc": 0.1582,
+      "sv_fraction": 0.9965,
+      "time_s": 65.5
+    },
+    {
+      "kernel": "poly",
+      "C": 1,
+      "train_acc": 0.6616,
+      "val_acc": 0.2976,
+      "sv_fraction": 0.982,
+      "time_s": 63.1
+    },
+    {
+      "kernel": "poly",
+      "C": 10,
+      "train_acc": 0.9575,
+      "val_acc": 0.4428,
+      "sv_fraction": 0.9644,
+      "time_s": 63.7
+    },
+    {
+      "kernel": "poly",
+      "C": 100,
+      "train_acc": 0.9991,
+      "val_acc": 0.4574,
+      "sv_fraction": 0.9611,
+      "time_s": 63.9
+    },
+    {
+      "kernel": "rbf",
+      "C": 0.01,
+      "train_acc": 0.3028,
+      "val_acc": 0.2862,
+      "sv_fraction": 1.0,
+      "time_s": 97.8
+    },
+    {
+      "kernel": "rbf",
+      "C": 0.1,
+      "train_acc": 0.4559,
+      "val_acc": 0.3972,
+      "sv_fraction": 0.9925,
+      "time_s": 92.7
+    },
+    {
+      "kernel": "rbf",
+      "C": 1,
+      "train_acc": 0.8266,
+      "val_acc": 0.5212,
+      "sv_fraction": 0.9502,
+      "time_s": 84.4
+    },
+    {
+      "kernel": "rbf",
+      "C": 10,
+      "train_acc": 0.9915,
+      "val_acc": 0.5368,
+      "sv_fraction": 0.9575,
+      "time_s": 91.9
+    },
+    {
+      "kernel": "rbf",
+      "C": 100,
+      "train_acc": 1.0,
+      "val_acc": 0.5264,
+      "sv_fraction": 0.9569,
+      "time_s": 91.8
+    }
+  ],
+  "selected": {
+    "kernel": "rbf",
+    "C": 10,
+    "val_acc": 0.5368
+  },
+  "test_acc": 0.5179
+}

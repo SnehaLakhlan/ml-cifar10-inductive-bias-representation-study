@@ -1,0 +1,12 @@
+{
+  "MLP": {
+    "params": 1015210,
+    "best_val_acc": 0.4446,
+    "test_acc": 0.4209
+  },
+  "CNN": {
+    "params": 1015904,
+    "best_val_acc": 0.7528,
+    "test_acc": 0.7295
+  }
+}

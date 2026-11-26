@@ -1,0 +1,17 @@
+{
+  "plain": {
+    "params": 1015210,
+    "best_val_acc": 0.5452,
+    "test_acc": 0.5211
+  },
+  "plain_reg": {
+    "params": 1015210,
+    "best_val_acc": 0.5278,
+    "test_acc": 0.5201
+  },
+  "patch": {
+    "params": 1013521,
+    "best_val_acc": 0.6516,
+    "test_acc": 0.6177
+  }
+}

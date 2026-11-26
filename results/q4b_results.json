@@ -1,0 +1,168 @@
+{
+  "pairs": [
+    {
+      "pair": [
+        "cat",
+        "dog"
+      ],
+      "test_errors_between_pair": 434,
+      "n_support_vectors": 1846,
+      "sv_fraction_of_pair_train": 0.923,
+      "errors_inside_margin_frac": 0.9400921658986175,
+      "mean_abs_score_errors": 0.38459557254553495,
+      "mean_abs_score_correct": 0.5033008953054705,
+      "centroid_distance": 3.288639545440674,
+      "mean_centroid_distance_all_pairs": 7.393920421600342
+    },
+    {
+      "pair": [
+        "automobile",
+        "truck"
+      ],
+      "test_errors_between_pair": 346,
+      "n_support_vectors": 1747,
+      "sv_fraction_of_pair_train": 0.8735,
+      "errors_inside_margin_frac": 0.9797687861271677,
+      "mean_abs_score_errors": 0.32842257758992477,
+      "mean_abs_score_correct": 0.5634855925061292,
+      "centroid_distance": 5.3339524269104,
+      "mean_centroid_distance_all_pairs": 7.393920421600342
+    },
+    {
+      "pair": [
+        "bird",
+        "deer"
+      ],
+      "test_errors_between_pair": 286,
+      "n_support_vectors": 1728,
+      "sv_fraction_of_pair_train": 0.864,
+      "errors_inside_margin_frac": 0.9055944055944056,
+      "mean_abs_score_errors": 0.45165817854355417,
+      "mean_abs_score_correct": 0.5714041302750893,
+      "centroid_distance": 3.049065589904785,
+      "mean_centroid_distance_all_pairs": 7.393920421600342
+    }
+  ],
+  "test_confusion_matrix": [
+    [
+      612,
+      42,
+      61,
+      33,
+      22,
+      18,
+      16,
+      26,
+      114,
+      56
+    ],
+    [
+      43,
+      667,
+      12,
+      31,
+      5,
+      16,
+      17,
+      10,
+      39,
+      160
+    ],
+    [
+      98,
+      34,
+      379,
+      103,
+      122,
+      93,
+      86,
+      52,
+      16,
+      17
+    ],
+    [
+      36,
+      35,
+      94,
+      388,
+      60,
+      196,
+      93,
+      48,
+      12,
+      38
+    ],
+    [
+      44,
+      13,
+      164,
+      82,
+      403,
+      72,
+      97,
+      94,
+      15,
+      16
+    ],
+    [
+      23,
+      15,
+      92,
+      238,
+      73,
+      410,
+      53,
+      57,
+      17,
+      22
+    ],
+    [
+      12,
+      32,
+      79,
+      115,
+      82,
+      48,
+      571,
+      25,
+      8,
+      28
+    ],
+    [
+      28,
+      30,
+      60,
+      91,
+      62,
+      102,
+      28,
+      539,
+      4,
+      56
+    ],
+    [
+      135,
+      86,
+      11,
+      27,
+      9,
+      18,
+      14,
+      11,
+      625,
+      64
+    ],
+    [
+      54,
+      186,
+      15,
+      37,
+      9,
+      21,
+      21,
+      26,
+      46,
+      585
+    ]
+  ]
+}

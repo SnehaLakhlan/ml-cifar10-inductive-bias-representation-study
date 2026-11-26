@@ -1,0 +1,43 @@
+{
+  "Q3a": {
+    "16": {
+      "params": 326323,
+      "val_mse": 0.06491263069311778
+    },
+    "128": {
+      "params": 785187,
+      "val_mse": 0.018676472916205725
+    },
+    "1024": {
+      "params": 4456099,
+      "val_mse": 0.0059103529234727226
+    }
+  },
+  "Q3a_selected": 1024,
+  "Q3a_test_mse": 0.0059706602613131205,
+  "Q3b_sigma": 0.4,
+  "Q3b_test_accuracy": {
+    "clean": 0.7532,
+    "corrupted": 0.2951,
+    "clean_AE(corrupted)": 0.5086,
+    "denoising_AE(corrupted)": 0.5347
+  },
+  "Q3c": {
+    "AE-16": {
+      "test_mse": 0.06546413923899333,
+      "probe_test_acc": 0.3388
+    },
+    "AE-128": {
+      "test_mse": 0.018839339355627694,
+      "probe_test_acc": 0.4015
+    },
+    "AE-1024": {
+      "test_mse": 0.005970660237471262,
+      "probe_test_acc": 0.5241
+    },
+    "DAE-1024": {
+      "test_mse": 0.015204648478825886,
+      "probe_test_acc": 0.5654
+    }
+  }
+}

@@ -1,0 +1,91 @@
+nohup: ignoring input
+
+--------------------------- Q4a ------------------------------
+
+{'kernel': 'linear', 'C': 0.01, 'train_acc': 0.6679, 'val_acc': 0.476, 'sv_fraction': np.float64(0.8313), 'time_s': 45.7}
+{'kernel': 'linear', 'C': 0.1, 'train_acc': 0.7659, 'val_acc': 0.4686, 'sv_fraction': np.float64(0.7944), 'time_s': 55.7}
+{'kernel': 'linear', 'C': 1, 'train_acc': 0.8695, 'val_acc': 0.462, 'sv_fraction': np.float64(0.7757), 'time_s': 125.3}
+{'kernel': 'linear', 'C': 10, 'train_acc': 0.9562, 'val_acc': 0.4496, 'sv_fraction': np.float64(0.7634), 'time_s': 513.0}
+{'kernel': 'linear', 'C': 100, 'train_acc': 0.9954, 'val_acc': 0.4394, 'sv_fraction': np.float64(0.758), 'time_s': 1312.2}
+{'kernel': 'poly', 'C': 0.01, 'train_acc': 0.124, 'val_acc': 0.108, 'sv_fraction': np.float64(0.9998), 'time_s': 66.0}
+{'kernel': 'poly', 'C': 0.1, 'train_acc': 0.2518, 'val_acc': 0.1582, 'sv_fraction': np.float64(0.9965), 'time_s': 65.5}
+{'kernel': 'poly', 'C': 1, 'train_acc': 0.6616, 'val_acc': 0.2976, 'sv_fraction': np.float64(0.982), 'time_s': 63.1}
+{'kernel': 'poly', 'C': 10, 'train_acc': 0.9575, 'val_acc': 0.4428, 'sv_fraction': np.float64(0.9644), 'time_s': 63.7}
+{'kernel': 'poly', 'C': 100, 'train_acc': 0.9991, 'val_acc': 0.4574, 'sv_fraction': np.float64(0.9611), 'time_s': 63.9}
+{'kernel': 'rbf', 'C': 0.01, 'train_acc': 0.3028, 'val_acc': 0.2862, 'sv_fraction': np.float64(1.0), 'time_s': 97.8}
+{'kernel': 'rbf', 'C': 0.1, 'train_acc': 0.4559, 'val_acc': 0.3972, 'sv_fraction': np.float64(0.9925), 'time_s': 92.7}
+{'kernel': 'rbf', 'C': 1, 'train_acc': 0.8266, 'val_acc': 0.5212, 'sv_fraction': np.float64(0.9502), 'time_s': 84.4}
+{'kernel': 'rbf', 'C': 10, 'train_acc': 0.9915, 'val_acc': 0.5368, 'sv_fraction': np.float64(0.9575), 'time_s': 91.9}
+{'kernel': 'rbf', 'C': 100, 'train_acc': 1.0, 'val_acc': 0.5264, 'sv_fraction': np.float64(0.9569), 'time_s': 91.8}
+
+kernel         C   train     val  SV frac
+linear      0.01   0.668   0.476    0.831
+linear       0.1   0.766   0.469    0.794
+linear         1   0.870   0.462    0.776
+linear        10   0.956   0.450    0.763
+linear       100   0.995   0.439    0.758
+poly        0.01   0.124   0.108    1.000
+poly         0.1   0.252   0.158    0.997
+poly           1   0.662   0.298    0.982
+poly          10   0.958   0.443    0.964
+poly         100   0.999   0.457    0.961
+rbf         0.01   0.303   0.286    1.000
+rbf          0.1   0.456   0.397    0.993
+rbf            1   0.827   0.521    0.950
+rbf           10   0.992   0.537    0.958
+rbf          100   1.000   0.526    0.957
+
+Selected: rbf, C=10 | val=0.5368 | TEST=0.5179
+
+--------------------------- Q4b ------------------------------
+
+
+--- cat vs dog (434 test confusions) ---
+{'pair': ['cat', 'dog'], 'test_errors_between_pair': 434, 'n_support_vectors': 1846, 'sv_fraction_of_pair_train': 0.923, 'errors_inside_margin_frac': 0.9400921658986175, 'mean_abs_score_errors': 0.38459557254553495, 'mean_abs_score_correct': 0.5033008953054705, 'centroid_distance': 3.288639545440674, 'mean_centroid_distance_all_pairs': 7.393920421600342}
+
+--- automobile vs truck (346 test confusions) ---
+{'pair': ['automobile', 'truck'], 'test_errors_between_pair': 346, 'n_support_vectors': 1747, 'sv_fraction_of_pair_train': 0.8735, 'errors_inside_margin_frac': 0.9797687861271677, 'mean_abs_score_errors': 0.32842257758992477, 'mean_abs_score_correct': 0.5634855925061292, 'centroid_distance': 5.3339524269104, 'mean_centroid_distance_all_pairs': 7.393920421600342}
+
+--- bird vs deer (286 test confusions) ---
+{'pair': ['bird', 'deer'], 'test_errors_between_pair': 286, 'n_support_vectors': 1728, 'sv_fraction_of_pair_train': 0.864, 'errors_inside_margin_frac': 0.9055944055944056, 'mean_abs_score_errors': 0.45165817854355417, 'mean_abs_score_correct': 0.5714041302750893, 'centroid_distance': 3.049065589904785, 'mean_centroid_distance_all_pairs': 7.393920421600342}
+
+--------------------------- Q4c ------------------------------
+
+{'method': 'kmeans', 'k': 5, 'val_nmi': 0.05494872287722054, 'val_ari': 0.02181102314212872, 'val_silhouette': 0.018197957426309586}
+{'method': 'kmeans', 'k': 10, 'val_nmi': 0.10374801232825195, 'val_ari': 0.050123594312327664, 'val_silhouette': -0.05427015200257301}
+{'method': 'kmeans', 'k': 15, 'val_nmi': 0.11118053934456505, 'val_ari': 0.04734051185219012, 'val_silhouette': -0.0666523352265358}
+{'method': 'kmeans', 'k': 20, 'val_nmi': 0.12878449865781513, 'val_ari': 0.06350382395393576, 'val_silhouette': -0.06893321871757507}
+{'method': 'gmm', 'k': 5, 'val_nmi': 0.06692474167528979, 'val_ari': 0.029078204935649745, 'val_silhouette': -0.1056884154677391}
+{'method': 'gmm', 'k': 10, 'val_nmi': 0.0901082391892106, 'val_ari': 0.041262665007157376, 'val_silhouette': -0.13241209089756012}
+{'method': 'gmm', 'k': 15, 'val_nmi': 0.09989654871316961, 'val_ari': 0.038994835996894094, 'val_silhouette': -0.13921426236629486}
+/home/m24ma2010/miniconda3/envs/ml3/lib/python3.11/site-packages/sklearn/mixture/_base.py:293: ConvergenceWarning: Best performing initialization did not converge. Try different init parameters, or increase max_iter, tol, or check for degenerate data.
+  warnings.warn(
+{'method': 'gmm', 'k': 20, 'val_nmi': 0.10646412802478926, 'val_ari': 0.04001655437933731, 'val_silhouette': -0.1385415494441986}
+Selected: kmeans, k=20 (val NMI 0.1288)
+TEST ARI = 0.0634   TEST NMI = 0.1270
+
+Contingency table (rows = true class, columns = cluster):
+airplane        7   55    7   36  152   38   35   49    7    3   23   28   42   51    4    4   16  340   70   33
+automobile     29   34   69    3    7  206   31   52   24   41   73  151   38   53   10   30   13   48   54   34
+bird            3  263   28   28   40   21   14   31   23    6   20   51    3   27   14   14  169  108  136    1
+cat            27  230   93   22    4   32   12   92   66   12   27   52    7   69   16   44   34   15  141    5
+deer            6  352   11    2    9   35   10   61   21    4   28   30    3   20   13   35  191   65  104    0
+dog            14  193   70   12    4   61    4   63   72   12   28   32    4  162    7   47   52   23  138    2
+frog           13  322   41   14    2   57    2   49   33   32   17   53    0   12   16   40  201   20   68    8
+horse          32  117   33   13   27   99   74   62   28   11  134   30   14   28   13   29   41   20  192    3
+ship           12   36   28    3   70   39   62   24    8    5   47   96   54  144    1    7    4  337   17    6
+truck          90   37   40    4   41   91  150   54   17   58   85  134   21   37    3    7    6   57   52   16
+
+class        SVM recall  cluster conc.
+airplane          0.612          0.340
+automobile        0.667          0.206
+bird              0.379          0.263
+cat               0.388          0.230
+deer              0.403          0.352
+dog               0.410          0.193
+frog              0.571          0.322
+horse             0.539          0.192
+ship              0.625          0.337
+truck             0.585          0.150
+
+Disagreement: {'pair': ['automobile', 'horse'], 'svm_confusion_rate': 0.02, 'cluster_overlap': 0.5970000000000001}
